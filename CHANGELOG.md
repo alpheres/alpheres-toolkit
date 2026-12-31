@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.1](https://github.com/alpheres/alpheres-toolkit/compare/v1.3.0...v1.3.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* stop declaring hooks.json twice in human-tone and secure-code ([b49c927](https://github.com/alpheres/alpheres-toolkit/commit/b49c9276b7a825134524eb63d0df9f4b577b2820))
+* stop declaring hooks.json twice in human-tone and secure-code ([b701934](https://github.com/alpheres/alpheres-toolkit/commit/b7019344f3c40f585a7947629c0d9e0338eac458))
+
 ## [1.3.0](https://github.com/alpheres/alpheres-toolkit/compare/v1.2.0...v1.3.0) (2026-09-15)
 
 
